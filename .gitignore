@@ -1,0 +1,8 @@
+build/
+*.bin
+*.elf
+*.map
+*.jpg
+*.log
+.DS_Store
+Thumbs.db
